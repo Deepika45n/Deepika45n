@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on [jobtracker and AI cover letter Generator](https://github.com/Deepika45n/jobtracker-and-ai-cover-generator)
 
-- 🌱 I’m currently learning **Docker**
+- 🌱 I’m currently learning **MERN Stack**
 
 - 🤝 I’m looking for help with [jobtracker and AI cover letter Generator](https://github.com/Deepika45n/jobtracker-and-ai-cover-generator)
 
