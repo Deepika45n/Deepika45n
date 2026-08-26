@@ -1,26 +1,128 @@
-<h1 align="center">Hi 👋, I'm Deepika N</h1>
-<h3 align="center">A passionate backend developer from India</h3>
+<h1 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=2000&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Hi+👋+I'm+Deepika+N;Full+Stack+Engineer;MERN+%26+Spring+Boot" alt="Typing SVG" />
+</h1>
 
-- 🔭 I’m currently working on [jobtracker and AI cover letter Generator](https://github.com/Deepika45n/jobtracker-and-ai-cover-generator)
-
-- 🌱 I’m currently learning **MERN Stack**
-
-- 🤝 I’m looking for help with [jobtracker and AI cover letter Generator](https://github.com/Deepika45n/jobtracker-and-ai-cover-generator)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/deepika-n-swamy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="deepika-n-swamy" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/odedeep45" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="odedeep45" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/deepika-n" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="deepika-n" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/deepikanbb1x" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="deepikanbb1x" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://img.shields.io/badge/Full%20Stack%20Developer-✨-blue?style=for-the-badge" alt="Badge" />
+  <img src="https://img.shields.io/badge/Based%20in-Bengaluru-orange?style=for-the-badge" alt="Location" />
+  <img src="https://img.shields.io/badge/Open%20to%20Opportunities-brightgreen?style=for-the-badge" alt="Status" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=deepika45n&show_icons=true&theme=radical&locale=en&layout=compact" alt="deepika45n" /></p>
+## 👨‍💻 About Me
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=deepika45n&show_icons=true&locale=en" alt="deepika45n" /></p>
+Full-stack software engineer with expertise in **Spring Boot**, **React.js**, **REST APIs**, and **SQL databases**. Built scalable applications with **Kafka**, **WebSockets**, and **Docker**. Passionate about clean code and solving problems efficiently. **450+ DSA problems** solved on LeetCode.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=deepika45n&" alt="deepika45n" /></p>
+📧 **deepikanswamys@gmail.com** |📍 **Bengaluru, Karnataka**
 
+---
+
+## 🛠️ Tech Stack
+
+### Languages & Web
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=java&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34C26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+### Backend & Frameworks
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20API-009688?style=flat-square)
+
+### Databases & Tools
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apache-kafka&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+
+---
+---
+
+## 🚀 Projects
+
+### **JobTracker AI — AI Cover Letter Generator**
+![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square)
+
+End-to-end full-stack application for job tracking and AI-powered cover letter generation.
+
+**Stack:** Spring Boot | React.js | MySQL | OpenAI API | JWT Auth | Vercel
+
+**Features:** Job tracking, AI cover letter generation, user authentication, responsive UI
+
+
+---
+
+### **Midas Ledger — Transaction Microservice**
+![Status](https://img.shields.io/badge/Status-Completed-success?style=flat-square)
+
+Real-time transaction processing microservice with event streaming.
+
+**Stack:** Spring Boot | Apache Kafka | H2 Database | Spring Data JPA | JUnit | RestTemplate
+
+**Features:** Real-time event ingestion, transaction validation, balance persistence, REST APIs, comprehensive testing
+
+---
+
+## 🎨 When I'm Not Coding
+
+When I'm not debugging code, you can find me:
+- 🎬 Binge-watching my favorite series and movies
+- 🎨 Creating art and exploring different artistic mediums
+- 💃 Dancing and expressing creativity through movement
+- 🎵 Listening to music across all genres
+- ✏️ Sketching and doodling my ideas on paper
+
+---
+
+## 🌐 Connect
+
+<p align="center">
+  <a href="mailto:deepikanswamys@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://linkedin.com/in/deepika-n-swamy">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/deepika45n">
+    <img src="https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://leetcode.com/deepika-n">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" />
+  </a>
+  <a href="https://www.codechef.com/users/odedeep45">
+    <img src="https://img.shields.io/badge/CodeChef-5B4E8C?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" />
+  </a>
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=deepika45n&show_icons=true&theme=radical&compact=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=deepika45n&show_icons=true&theme=radical" alt="GitHub Stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=deepika45n&theme=radical" alt="GitHub Streak" />
+</p>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=deepika45n&style=for-the-badge&color=00D9FF" alt="Profile Views" />
+</p>
+
+<p align="center">
+  <b>⭐ Open to exciting opportunities in Full-Stack Development & Microservices!</b>
+</p>
